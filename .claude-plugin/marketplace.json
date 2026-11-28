@@ -1,0 +1,5 @@
+{
+  "name": "lazo-rosa",
+  "owner": { "name": "AitorenseForense" },
+  "plugins": [{ "name": "lazo-rosa", "source": "./", "description": "Tema kawaii rosa y fucsia, claro y oscuro, con lacitos y corazones" }]
+}
